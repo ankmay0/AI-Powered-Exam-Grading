@@ -1,0 +1,32 @@
+{
+  "id": "9efd407c",
+  "exam_id": "ad81f466",
+  "exam_title": "Mid term Exam",
+  "student_name": "Unknown Student",
+  "submitted_at": "2026-01-09T16:17:28.218664",
+  "extracted_text": "Agra.",
+  "grading": {
+    "student_name": "Unknown Student",
+    "questions": [
+      {
+        "question_number": 1,
+        "question_text": "What is the capital of India?",
+        "correct_answer": "New Delhi",
+        "student_answer": "Agra.",
+        "is_correct": false,
+        "score": 0,
+        "max_score": 10,
+        "feedback": "Incorrect. Agra is a major city in India, but it is not the capital. The capital of India is New Delhi."
+      }
+    ],
+    "total_score": 0,
+    "max_total_score": 10,
+    "percentage": 0,
+    "grade": "F",
+    "overall_feedback": "The student did not correctly identify the capital of India. Further study on basic geographical facts is recommended.",
+    "suggestions": [
+      "Review the capitals of major countries.",
+      "Focus on distinguishing between important cities and national capitals."
+    ]
+  }
+}

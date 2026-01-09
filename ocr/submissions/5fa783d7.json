@@ -1,0 +1,31 @@
+{
+  "id": "5fa783d7",
+  "exam_id": "ad81f466",
+  "exam_title": "Mid term Exam",
+  "student_name": "Ankmay",
+  "submitted_at": "2026-01-09T16:10:38.611542",
+  "extracted_text": "New Delhi",
+  "grading": {
+    "student_name": "Unknown Student",
+    "questions": [
+      {
+        "question_number": 1,
+        "question_text": "What is the capital of India?",
+        "correct_answer": "New Delhi",
+        "student_answer": "New Delhi",
+        "is_correct": true,
+        "score": 10,
+        "max_score": 10,
+        "feedback": "Correct answer."
+      }
+    ],
+    "total_score": 10,
+    "max_total_score": 10,
+    "percentage": 100,
+    "grade": "A",
+    "overall_feedback": "Excellent performance! The student correctly answered all questions.",
+    "suggestions": [
+      "Continue to maintain this high standard of accuracy."
+    ]
+  }
+}
